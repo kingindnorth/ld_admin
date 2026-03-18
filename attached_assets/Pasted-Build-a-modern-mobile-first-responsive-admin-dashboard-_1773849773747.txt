@@ -1,0 +1,111 @@
+Build a modern, mobile-first, responsive admin dashboard web app for managing feature flags.
+
+Tech stack:
+- React (with hooks)
+- Tailwind CSS (for styling)
+- Headless UI or Radix UI (for accessible components)
+- Use a clean component-based architecture
+
+Design style:
+- Minimal, modern SaaS dashboard (inspired by Stripe, Vercel, Linear)
+- Soft shadows, rounded-xl cards, subtle gradients
+- Light + Dark mode toggle
+- Smooth micro-interactions and transitions
+- Use a professional color palette (indigo / slate / neutral tones)
+
+Layout:
+- Mobile-first design, fully responsive up to large desktop
+- Sidebar navigation (collapsible on mobile as bottom tab or hamburger menu)
+- Top header with search, admin profile, theme toggle
+- Main dashboard content area with cards and tables
+
+Core Features UI:
+
+1. Feature Flags List Page:
+- Display all feature flags in a clean table or card list
+- Each row/card includes:
+  - Feature name
+  - Status toggle (ON/OFF switch)
+  - Description (short)
+  - Last updated timestamp
+  - Environment tag (prod/dev/staging)
+- Include:
+  - Search bar (filter flags)
+  - Dropdown filters (by status, country, environment)
+  - "Create Feature Flag" button (floating action button on mobile)
+
+2. Toggle Interaction:
+- Use a smooth animated switch
+- Instant UI feedback (optimistic update)
+- Show toast notification on change (success/error)
+
+3. Feature Flag Detail / Edit Drawer (or modal):
+- Opens when clicking a flag
+- Contains:
+  - Feature name (editable)
+  - Global ON/OFF toggle
+  - JSON configuration editor (code editor style with syntax highlighting)
+  - Country-specific targeting:
+    - Multi-select dropdown for country codes
+    - Option to enable/disable per country
+  - Fields like:
+    - Image URL (with preview)
+    - Arbitrary key-value pairs
+- Save / Cancel buttons
+- Validation for JSON
+
+4. JSON Editor:
+- Styled like a code editor
+- Monospace font
+- Syntax highlighting
+- Error handling for invalid JSON
+
+5. Create New Feature Flag:
+- Form with:
+  - Name
+  - Description
+  - Default state (on/off)
+  - JSON config
+- Clean step-based UI (optional wizard style)
+
+6. Analytics Section (optional but included UI):
+- Show simple stats:
+  - Total flags
+  - Active flags
+  - Flags by country
+- Use simple charts (bar/pie)
+
+7. UX Enhancements:
+- Loading skeletons
+- Empty states (no flags yet)
+- Toast notifications
+- Confirmation dialog before destructive actions
+- Keyboard-friendly interactions
+
+8. Responsiveness:
+- On mobile:
+  - Cards instead of tables
+  - Bottom sheet for editing flags
+- On desktop:
+  - Full table + side panel editor
+
+9. Accessibility:
+- Proper ARIA labels
+- Focus states
+- High contrast support
+
+10. Mock Data:
+- Include realistic sample feature flags with:
+  - country-based config
+  - image URLs
+  - JSON payloads
+
+Output:
+- Clean, modular React components
+- Well-structured folders
+- Ready-to-run UI with mock backend (no real API required)
+
+Bonus:
+- Add subtle animations using Framer Motion
+- Add inline image preview when URL is entered
+- Add copy-to-clipboard for JSON

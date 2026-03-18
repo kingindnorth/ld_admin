@@ -1,0 +1,6 @@
+packages:
+  "framer-motion": "For smooth page transitions, drawer animations, and interactive toggle switches"
+  "recharts": "For rendering beautiful analytics charts (bar, pie) in the dashboard"
+  "date-fns": "For formatting timestamps on feature flags"
+  "clsx": "Utility for conditionally joining class names"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
